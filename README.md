@@ -14,6 +14,22 @@ My work spans the full stack — from polished React/Next.js interfaces to APIs,
 
 ---
 
+## 🎬 Featured Video
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=4IOr-fpea9A">
+    <img
+      src="https://img.youtube.com/vi/4IOr-fpea9A/maxresdefault.jpg"
+      alt="Watch my featured video"
+      width="800"
+    />
+  </a>
+</p>
+
+<p align="center">
+  ▶️ Click the thumbnail to watch on YouTube
+</p>
+
 ## 🚀 Featured Projects
 
 ### 🎼 [TrackPulse — AI-powered audio intelligence platform](https://trackpulse-ai.vercel.app/)
