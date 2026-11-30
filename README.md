@@ -26,10 +26,6 @@ My work spans the full stack — from polished React/Next.js interfaces to APIs,
   </a>
 </p>
 
-<p align="center">
-  ▶️ Click the thumbnail to watch on YouTube
-</p>
-
 ## 🚀 Featured Projects
 
 ### 🎼 [TrackPulse — AI-powered audio intelligence platform](https://trackpulse-ai.vercel.app/)
