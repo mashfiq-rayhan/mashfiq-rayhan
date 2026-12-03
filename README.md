@@ -14,7 +14,7 @@ My work spans the full stack — from polished React/Next.js interfaces to APIs,
 
 ---
 
-## 🎬 Featured Video
+## 🎬 Featured
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=4IOr-fpea9A">
